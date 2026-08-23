@@ -4,6 +4,8 @@ This playbook is a practical plan for building an **AWS Solution Architect (SA) 
 
 It is written from a **GenAI solutioning** standpoint: start with jobs-to-be-done, then knowledge, tools, orchestration, evaluation, and operations.
 
+For the **one client call, existing AWS estate, draw.io-first** engagement, read [aws-sa-agent-single-call-drawio.md](./aws-sa-agent-single-call-drawio.md). That is the product-shaped view of what the agent *does* and what it *hands back*.
+
 ---
 
 ## 1. What we are actually building
