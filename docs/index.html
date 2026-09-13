@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Status</title>
+    <meta name="description" content="Small-circle status board. Current health of personal services." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="brand">
+          <span class="pulse" id="pulse" aria-hidden="true"></span>
+          <div>
+            <h1 id="title">Status</h1>
+            <p id="org"></p>
+          </div>
+        </div>
+        <p class="meta" id="updated"></p>
+      </header>
+
+      <section class="banner" id="banner" aria-live="polite"></section>
+
+      <section class="section">
+        <h3>Services</h3>
+        <div class="card" id="services"></div>
+      </section>
+
+      <section class="section">
+        <h3>Incidents</h3>
+        <div class="card" id="incidents"></div>
+      </section>
+
+      <p class="footnote" id="contact"></p>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
