@@ -1,0 +1,91 @@
+{
+  "title": "Vivek Status",
+  "org": "Vivek Pratap Chaurasia",
+  "description": "Live status for a small set of personal services. Bookmark this page \u2014 it is meant for a handful of people, not the public internet.",
+  "contact": "vivekpratap07@gmail.com",
+  "timezone": "America/Los_Angeles",
+  "updatedAt": "2026-09-13T12:00:00Z",
+  "services": [
+    {
+      "id": "website",
+      "name": "Website",
+      "description": "Public pages and this status board",
+      "status": "operational"
+    },
+    {
+      "id": "blog",
+      "name": "Blog / notes",
+      "description": "Problem write-ups and solutions",
+      "status": "operational"
+    },
+    {
+      "id": "api",
+      "name": "API",
+      "description": "Small personal endpoints",
+      "status": "operational"
+    },
+    {
+      "id": "notify",
+      "name": "Notifications",
+      "description": "Email and alerts to the inner circle",
+      "status": "operational"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-2026-09-08",
+      "title": "Elevated latency on API",
+      "severity": "degraded",
+      "serviceIds": [
+        "api"
+      ],
+      "startedAt": "2026-09-08T16:20:00Z",
+      "resolvedAt": "2026-09-08T17:05:00Z",
+      "updates": [
+        {
+          "at": "2026-09-08T16:22:00Z",
+          "status": "investigating",
+          "message": "Seeing slower responses on the personal API. Checking the origin."
+        },
+        {
+          "at": "2026-09-08T16:48:00Z",
+          "status": "identified",
+          "message": "A cold cache after a deploy. Warming paths and watching error rates."
+        },
+        {
+          "at": "2026-09-08T17:05:00Z",
+          "status": "resolved",
+          "message": "Latency back to normal. No data loss."
+        }
+      ]
+    },
+    {
+      "id": "inc-2026-08-21",
+      "title": "Scheduled maintenance \u2014 notifications",
+      "severity": "maintenance",
+      "serviceIds": [
+        "notify"
+      ],
+      "startedAt": "2026-08-21T06:00:00Z",
+      "resolvedAt": "2026-08-21T07:15:00Z",
+      "updates": [
+        {
+          "at": "2026-08-21T06:00:00Z",
+          "status": "maintenance",
+          "message": "Planned window to rotate credentials. Delivery paused."
+        },
+        {
+          "at": "2026-08-21T07:15:00Z",
+          "status": "resolved",
+          "message": "Window closed. Queued notices flushed."
+        }
+      ]
+    }
+  ],
+  "uptime": {
+    "website": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "blog": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "api": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooodoooooo",
+    "notify": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooomooooooooooooo"
+  }
+}
