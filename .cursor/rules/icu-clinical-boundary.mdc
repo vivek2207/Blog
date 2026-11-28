@@ -1,0 +1,15 @@
+---
+description: Clinical, privacy, and copy boundaries for the ICU Caregiver Co-pilot
+globs: icu-caregiver-copilot/**/*
+alwaysApply: false
+---
+
+- This tool organizes the family's own notes and asks process questions. It does not diagnose, triage, rank urgency, or recommend starting, stopping, or changing any drug, dose, or procedure.
+- Do not say whether the patient is improving, worsening, or receiving right or wrong care. Do not suggest a hospital transfer. Transfer questions appear only after the caregiver asks, and they are safety questions.
+- Tool voice must not contain: wrong, hidden, too late, danger, debatable, negligence, negligent, you should move, survival odds, survival chance. Quoting a doctor's blanket phrase such as "very sick" is allowed only as the doctor's words.
+- Do not store patient name, hospital name, UHID, doctor name, photos, or voice audio. Run redaction before anything is kept. Uncertain extractions stay unpinned until the caregiver confirms them.
+- Do not add network calls, analytics, cloud OCR, cloud speech-to-text, or a server database. Ledger state stays in the browser.
+- Do not claim a named intensivist has signed off the question library unless a real sign-off record is in the repo.
+- Do not invent a grievance officer's name. Leave the role unnamed until a real contact exists.
+- Lab lines describe what a test measures in general. They do not interpret the number. Do not color a value as good or bad.
+- A sudden bedside change shows "Tell the nurse now" and stops. No clinical advice follows that banner.
